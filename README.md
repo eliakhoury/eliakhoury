@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Elia Khoury
 
-<!--
-**eliakhoury/eliakhoury** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | Final-Year Computer Science Student**
 
-Here are some ideas to get you started:
+I'm a software developer with professional experience in full-stack development, currently completing my B.Sc. in Computer Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus is building reliable, secure and practical software that solves real-world problems.
+
+## Technical Skills
+
+- **Languages:** TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js, Angular
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** PostgreSQL, MySQL, MongoDB
+- **Tools:** Git, Docker, CI/CD
+
+## Education & Professional Training
+
+- B.Sc. in Computer Science — Netanya Academic College, expected 2027
+- Practical Software Engineering Diploma — ORT Braude College
+- AI for Developers — ForsaTech, in progress
+
+## Engineering Interests
+
+- Software architecture and backend engineering
+- Reliable and maintainable software systems
+- AI-powered applications
+- Practical solutions that improve people's lives
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/eliakhoury/)
